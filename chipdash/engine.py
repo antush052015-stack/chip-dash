@@ -49,7 +49,7 @@ def build(level,sc,arc):
     def waitkey(n):
         I(ld(0xE,5)); L(n+'a'); I(SKP); J(n+'a'); L(n+'b'); I(SKNP); J(n+'b')
     I(0x00FF if sc==2 else CLR, CLR)
-    for t,y in (('CHIP DASH',2),('CHIP-8 PORT',8),('BY ANTON, CLAUDE',14),('ORIGINAL BY',20),('SOTIES24, CLAUDE',26)):
+    for t,y in (('CHIP DASH',2),('CHIP-8 PORT',8),('BY ANTON, CLAUDE',14),('ORIGINAL BY',20),('SOTOS24, CLAUDE',26)):
         say(t,32-2*len(t),y)
     seconds(210,'t1'); seconds(210,'t2')
     L('title'); I(0x00FF if sc==2 else CLR, CLR)
